@@ -1,0 +1,378 @@
+{
+ "collected_by": "Gemini",
+ "collected_at": "2026-12-16",
+ "note": "EGO 브라우저로 gemini.google.com 에 docs/GEMINI_TASK.md 질문 → 받은 JSON 그대로. unkoa.com 1곳은 접속 불가로 제외(Claude 확인).",
+ "sites": [
+  {
+   "name": "HubSpot Free Blogging Templates",
+   "url": "https://www.hubspot.com/resources/templates/blogging",
+   "category": "blog",
+   "desc": "리스트형, 하우투, 인포그래픽 등 검증된 블로그 포스트 아웃라인과 편집 캘린더 무료 제공",
+   "free": "무료",
+   "found_from": "hubspot blog post templates download"
+  },
+  {
+   "name": "HubSpot 30 Free Blog Post Templates",
+   "url": "https://offers.hubspot.com/blog-post-templates",
+   "category": "blog",
+   "desc": "바로 빈칸만 채워 쓸 수 있는 30종의 블로그 글쓰기 전용 템플릿 키트",
+   "free": "무료",
+   "found_from": "hubspot blog post templates download"
+  },
+  {
+   "name": "Ahrefs Blog Post Templates",
+   "url": "https://ahrefs.com/blog/blog-post-templates/",
+   "category": "blog",
+   "desc": "SEO 상위 노출을 위한 리스트, 비교 리뷰, 단계별 가이드 등 6가지 블로그 템플릿 제공",
+   "free": "무료",
+   "found_from": "blog post templates structure hubspot ahrefs backlinko"
+  },
+  {
+   "name": "Backlinko Blog Post Template Library",
+   "url": "https://backlinko.com/templates/marketing/blog-post",
+   "category": "blog",
+   "desc": "백링크와 공유를 유도하는 확장형 리스트·궁극의 가이드·비교 글 구글 독스/워드 템플릿",
+   "free": "무료",
+   "found_from": "blog post templates structure hubspot ahrefs backlinko"
+  },
+  {
+   "name": "Semrush Blog Post Templates",
+   "url": "https://www.semrush.com/blog/blog-post-templates/",
+   "category": "blog",
+   "desc": "검색 의도별 5가지 핵심 블로그 구성(정의형, 필러 페이지, 리스트 등) 가이드 및 서식",
+   "free": "무료",
+   "found_from": "semrush blog post templates structure"
+  },
+  {
+   "name": "Notion YouTube Content Calendar Template",
+   "url": "https://www.notion.com/templates/youtube-content-calendar-605",
+   "category": "longform",
+   "desc": "아이디어 기획부터 썸네일, 대본, 업로드 일정까지 한 번에 관리하는 노션 유튜버 템플릿",
+   "free": "무료",
+   "found_from": "notion youtube creator templates blog content calendar"
+  },
+  {
+   "name": "노션너굴 유튜브·블로그·인스타 콘텐츠 캘린더",
+   "url": "https://www.notion.com/en-US/templates/content-calendar-youtube-blog-instagram",
+   "category": "korean",
+   "desc": "하나의 아이디어를 유튜브·쇼츠·블로그·릴스로 확장해 발행 일정을 관리하는 한국형 노션 템플릿",
+   "free": "유료",
+   "found_from": "notion youtube creator templates blog content calendar"
+  },
+  {
+   "name": "vidIQ YouTube Video Script Template",
+   "url": "https://vidiq.com/blog/post/write-youtube-video-script/",
+   "category": "longform",
+   "desc": "브이로그, 튜토리얼, 리뷰, 코멘터리 등 장르별 유튜브 롱폼 대본 구조 및 복사 가능한 서식",
+   "free": "무료",
+   "found_from": "youtube video script structure hook retention cta vidiq think media"
+  },
+  {
+   "name": "Hooked YouTube Script Templates",
+   "url": "https://www.hooked.so/blog/script-for-youtube-video",
+   "category": "longform",
+   "desc": "쇼츠, 5~15분 미드폼, 20분 이상 롱폼 영상의 시청 지속률 중심 빈칸 채우기 대본 템플릿",
+   "free": "무료",
+   "found_from": "youtube video script structure hook retention cta vidiq think media"
+  },
+  {
+   "name": "Flarecut Faceless Video Script Templates",
+   "url": "https://flarecut.com/ko/blog/script-writing-faceless-videos/",
+   "category": "script",
+   "desc": "얼굴 없는 유튜브 채널 및 AI 보이스오버 영상에 특화된 스토리텔링 대본 템플릿",
+   "free": "무료",
+   "found_from": "유튜브 롱폼 대본 구조 템플릿 후킹 스토리텔링"
+  },
+  {
+   "name": "Viraloop Short Form Video Script Templates",
+   "url": "https://viraloop.io/blog/short-form-video-script-templates",
+   "category": "shortform",
+   "desc": "틱톡, 릴스, 쇼츠에서 반복 재사용 가능한 7가지 검증된 숏폼 대본 포맷",
+   "free": "무료",
+   "found_from": "short form video hook script templates tiktok reels shorts"
+  },
+  {
+   "name": "Virvid Viral Shorts Hooks Templates",
+   "url": "https://virvid.ai/blog/ai-shorts-hooks-templates",
+   "category": "script",
+   "desc": "호기심 유발, 문제 해결, 직설적 호출 등 복사해 바로 쓰는 50가지 숏폼 후킹 문구 템플릿",
+   "free": "무료",
+   "found_from": "short form video hook script templates tiktok reels shorts"
+  },
+  {
+   "name": "다솔인 AI 릴스/숏츠 대본 생성기",
+   "url": "https://dasolin.net/shorts-script",
+   "category": "korean",
+   "desc": "주제와 타깃, 전환 목표(저장·프로필 클릭 등)에 맞춰 3가지 후킹 대본을 생성하는 한국 서비스",
+   "free": "무료",
+   "found_from": "쇼츠 릴스 틱톡 대본 구조 공식 템플릿"
+  },
+  {
+   "name": "CapCut TikTok & Reels Templates",
+   "url": "https://www.capcut.com/template/social/tiktok-reels",
+   "category": "shortform",
+   "desc": "트렌드 음악과 컷 전환, 자막 애니메이션이 적용된 틱톡·릴스·쇼츠 공식 편집 템플릿",
+   "free": "부분무료",
+   "found_from": "capcut templates tiktok reels shorts official site"
+  },
+  {
+   "name": "InVideo Video Templates",
+   "url": "https://invideo.io/templates/",
+   "category": "shortform",
+   "desc": "유튜브 쇼츠, 인스타 릴스, 인트로/아웃트로 등 5,000개 이상의 온라인 영상 템플릿 라이브러리",
+   "free": "부분무료",
+   "found_from": "veed.io invideo.io descript.com opus.pro templates"
+  },
+  {
+   "name": "VEED.IO",
+   "url": "https://www.veed.io/",
+   "category": "shortform",
+   "desc": "자동 자막 스타일과 소셜 미디어 숏폼 레이아웃 템플릿을 지원하는 웹 기반 영상 편집기",
+   "free": "부분무료",
+   "found_from": "veed.io invideo.io descript.com opus.pro templates"
+  },
+  {
+   "name": "Canva YouTube Thumbnail Templates",
+   "url": "https://www.canva.com/youtube-thumbnails/templates/",
+   "category": "thumbnail",
+   "desc": "클릭률을 높이는 고대비 타이포그래피와 인물 배치 디자인의 무료 유튜브 썸네일 템플릿",
+   "free": "부분무료",
+   "found_from": "youtube video script templates thumbnail templates canva capcut"
+  },
+  {
+   "name": "Canva 무료 동영상 편집 템플릿",
+   "url": "https://www.canva.com/ko_kr/video-editor/templates/",
+   "category": "design",
+   "desc": "한국어 폰트와 요소를 지원하는 쇼츠·릴스·유튜브 인트로/아웃트로 올인원 디자인 템플릿",
+   "free": "부분무료",
+   "found_from": "유튜브 영상 편집 소스 템플릿 무료 사이트 추천"
+  },
+  {
+   "name": "Adobe Express YouTube Thumbnail Maker",
+   "url": "https://www.adobe.com/express/create/thumbnail/youtube",
+   "category": "thumbnail",
+   "desc": "원클릭 배경 제거 및 카테고리별 고화질 유튜브 썸네일·배너 템플릿을 제공하는 어도비 웹툴",
+   "free": "부분무료",
+   "found_from": "site:adobe.com express youtube thumbnail templates"
+  },
+  {
+   "name": "Editcraft Library (Figma Thumbnail Templates)",
+   "url": "https://www.editcraftlibrary.com/",
+   "category": "thumbnail",
+   "desc": "금융, 교육, 브이로그, 코멘터리 등 장르별 피그마(Figma) 전용 유튜브 썸네일 122종 라이브러리",
+   "free": "유료",
+   "found_from": "figma community youtube thumbnail templates"
+  },
+  {
+   "name": "Photopea",
+   "url": "https://www.photopea.com/",
+   "category": "design",
+   "desc": "별도 설치 없이 웹에서 포토샵 PSD 썸네일 템플릿 파일을 그대로 열어 수정할 수 있는 무료 툴",
+   "free": "무료",
+   "found_from": "https://www.photopea.com/ thumbnail template"
+  },
+  {
+   "name": "Freepik YouTube Thumbnail Resources",
+   "url": "https://www.freepik.com/free-photos-vectors/youtube-thumbnail-design-resources",
+   "category": "thumbnail",
+   "desc": "포토샵 PSD 및 벡터 형식의 고퀄리티 유튜브 썸네일·커버 그래픽 템플릿 모음",
+   "free": "부분무료",
+   "found_from": "freepik youtube thumbnail templates free"
+  },
+  {
+   "name": "미리캔버스 (MiriCanvas) 유튜브 썸네일 템플릿",
+   "url": "https://www.miricanvas.com/ko/template/youtube_thumb",
+   "category": "korean",
+   "desc": "국내 유튜브 트렌드와 한국어 폰트에 최적화된 썸네일, 채널아트, 카드뉴스 템플릿 플랫폼",
+   "free": "부분무료",
+   "found_from": "유튜브 대본 템플릿 썸네일 템플릿 미리캔버스 망고보드 노션"
+  },
+  {
+   "name": "망고보드 (MangoBoard) 유튜브 썸네일 템플릿",
+   "url": "https://www.mangoboard.net/templates/youtube-thumnail",
+   "category": "korean",
+   "desc": "유튜브 썸네일, 쇼츠·릴스 커버, 네이버 블로그 배너까지 한 번에 제작 가능한 국내 디자인 툴",
+   "free": "부분무료",
+   "found_from": "유튜브 대본 템플릿 썸네일 템플릿 미리캔버스 망고보드 노션"
+  },
+  {
+   "name": "툴디 (Tooldi) 디자인 템플릿",
+   "url": "https://www.tooldi.com/template",
+   "category": "korean",
+   "desc": "카드뉴스, 소셜 미디어, 프레젠테이션, 실무 문서 서식을 웹에서 바로 편집하는 국내 플랫폼",
+   "free": "부분무료",
+   "found_from": "툴디 tooldi 디자인 템플릿 사이트"
+  },
+  {
+   "name": "Mixkit Free Video Editing Templates",
+   "url": "https://mixkit.co/free-video-templates/",
+   "category": "longform",
+   "desc": "유튜브 설명란에서 자주 추천되는 가입·출처 표기 불필요 무료 프리미어/애프터이펙트 자막·전환 템플릿",
+   "free": "무료",
+   "found_from": "mixkit free video templates premiere capcut"
+  },
+  {
+   "name": "Envato Elements YouTube Intro Templates",
+   "url": "https://elements.envato.com/video-templates/youtube+intro",
+   "category": "longform",
+   "desc": "해외·국내 유튜버 설명란 단골 추천 구독형 에셋 마켓(인트로, 자막 바, B-roll, 효과음 무제한)",
+   "free": "유료",
+   "found_from": "유튜브 영상 설명란 추천 템플릿 사이트 모션엘리먼츠 엔바토 노션"
+  },
+  {
+   "name": "Motion Array",
+   "url": "https://motionarray.com/",
+   "category": "longform",
+   "desc": "프리미어 프로·애프터이펙트 모션 그래픽 템플릿, 트랜지션, LUT, 스톡 영상을 통합 제공하는 플랫폼",
+   "free": "부분무료",
+   "found_from": "mixkit motion array epidemic sound artlist youtube templates"
+  },
+  {
+   "name": "모션엘리먼츠 (MotionElements)",
+   "url": "https://www.motionelements.com/ko/",
+   "category": "korean",
+   "desc": "한국어 지원 아시아 최대 스톡·영상 템플릿 마켓으로 유튜버 설명란에서 자주 링크되는 에셋 사이트",
+   "free": "부분무료",
+   "found_from": "유튜브 영상 설명란 추천 템플릿 사이트 모션엘리먼츠 엔바토 노션"
+  },
+  {
+   "name": "Epidemic Sound",
+   "url": "https://www.epidemicsound.com",
+   "category": "longform",
+   "desc": "수많은 유튜버 영상 설명란에 제휴 링크로 올라오는 저작권 해결 배경음악·전환 효과음 라이브러리",
+   "free": "유료",
+   "found_from": "mixkit motion array epidemic sound artlist youtube templates"
+  },
+  {
+   "name": "Freeticon 유튜브 쇼츠·릴스 디자인 템플릿",
+   "url": "https://www.youtube.com/watch?v=ek1qkUTUKTo",
+   "category": "shortform",
+   "desc": "프리미어, 파이널컷, 캡컷 등에서 쓸 수 있는 쇼츠·릴스 브라우저 프레임 템플릿 배포 유튜브 채널",
+   "free": "무료",
+   "found_from": "유튜브 대본 템플릿 썸네일 템플릿 추천 사이트"
+  }
+ ],
+ "structures": [
+  {
+   "format": "blog",
+   "name": "리스트형 포스트 (The List Post / Listicle)",
+   "steps": [
+    "호기심을 자극하는 숫자 포함 제목 (예: XX가지 방법/도구)",
+    "짧은 도입부 (독자의 문제 공감 + 목차/핵심 요약 제시)",
+    "번호가 매겨진 H2 소제목별 핵심 포인트 및 구체적 실행 팁",
+    "전체 요약 및 관련 글/행동 유도(CTA) 마무리"
+   ],
+   "tip": "각 항목의 길이와 포맷(이미지, 불릿, 볼드체)을 일관되게 맞추고 스캔하기 쉽게 작성하세요.",
+   "source_url": "https://ahrefs.com/blog/blog-post-templates/"
+  },
+  {
+   "format": "blog",
+   "name": "단계별 하우투 가이드 (Step-by-Step How-To Guide)",
+   "steps": [
+    "PSP 공식 도입부 (Problem 문제 제기 - Solution 해결책 요약 - Proof 경험/성과 증명)",
+    "사전 준비물 및 전체 프로세스 한눈에 보기",
+    "시간순·논리순 단계별 실행 가이드 (Step 1 ~ Step N, 각 단계별 화면 캡처/예시 포함)",
+    "자주 겪는 시행착오(Troubleshooting) 해결 및 다음 단계 안내"
+   ],
+   "tip": "도입부에서 독자가 이 글을 끝까지 읽었을 때 얻게 될 구체적인 결과물을 먼저 보여주세요.",
+   "source_url": "https://www.semrush.com/blog/blog-post-templates/"
+  },
+  {
+   "format": "blog",
+   "name": "경쟁사/제품 비교 리뷰 (Competitor Comparison / Product Showdown)",
+   "steps": [
+    "비교 대상 선정 기준 및 핵심 결론 요약 (누구에게 무엇이 맞는지 두괄식 제시)",
+    "주요 평가 항목별 비교표 (가격, 핵심 기능, 장단점)",
+    "제품/서비스 A 심층 분석 -> 제품/서비스 B 심층 분석",
+    "상황별 최종 추천 및 선택 가이드 (CTA)"
+   ],
+   "tip": "한쪽만 일방적으로 칭찬하기보다 각 도구의 명확한 단점과 적합한 사용자층을 함께 제시해야 신뢰도가 높습니다.",
+   "source_url": "https://backlinko.com/templates/marketing/blog-post"
+  },
+  {
+   "format": "blog",
+   "name": "설득형 카피라이팅 블로그 구조 (PREP / PAS 프레임워크)",
+   "steps": [
+    "Point / Problem: 핵심 결론 또는 독자가 겪는 고통스러운 문제 직격",
+    "Reason / Agitation: 그 결론이 맞는 이유 또는 문제를 방치했을 때의 심각성 부각",
+    "Example / Solution: 구체적인 사례, 데이터, 해결 방법 제시",
+    "Point / CTA: 핵심 메시지 재강조 및 댓글·이웃추가·링크 클릭 유도"
+   ],
+   "tip": "네이버 블로그 등 모바일 체류 시간이 짧은 플랫폼에서는 첫 3줄 안에 결론(Point)을 배치하는 두괄식 구성이 유리합니다.",
+   "source_url": "https://kmong.com/article/397--%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EA%B8%80%EC%93%B0%EA%B8%B0-9%EA%B0%80%EC%A7%80-%EB%85%B8%ED%95%98%EC%9A%B0"
+  },
+  {
+   "format": "longform",
+   "name": "시청 지속률 극대화 3단계 프레임워크 (Hook - Hold - Payoff)",
+   "steps": [
+    "Hook (첫 8~15초): 썸네일·제목의 약속을 즉시 확인시키고 호기심 격차(Information Gap) 생성",
+    "Hold (본론): 60~90초마다 오픈 루프(미해결 질문)와 패턴 인터럽트(화면·톤 전환) 배치",
+    "Payoff (결론 30~60초): 핵심 보상 전달 후 '결론적으로' 같은 이탈 유발 멘트 없이 다음 영상으로 자연스럽게 연결"
+   ],
+   "tip": "인사말('안녕하세요 오늘은~')을 삭제하고 첫 문장부터 결과물이나 반전 주장을 던져 초반 1분 이탈률을 방어하세요.",
+   "source_url": "https://mysocial.io/blog/make-youtube-script/"
+  },
+  {
+   "format": "longform",
+   "name": "vidIQ 4단 표준 유튜브 대본 구조",
+   "steps": [
+    "Hook / Intro (0~15초): 시청자의 문제 명명 또는 결과 약속",
+    "Main Content (본론): 3~5개의 명확한 핵심 포인트로 구조화 (각 포인트별 사례·시연 포함)",
+    "Call to Action (CTA): 영상 흐름에 맞춘 단 하나의 행동(댓글 질문 답변, 구독 등) 요청",
+    "End Screen Plan: 최종 화면 요소와 이어지는 추천 영상 예고 멘트"
+   ],
+   "tip": "분당 약 125~150단어 속도로 분량을 계산하고, 초고 완성 후 불필요한 반복 설명 20%를 덜어내세요.",
+   "source_url": "https://vidiq.com/blog/post/write-youtube-video-script/"
+  },
+  {
+   "format": "longform",
+   "name": "7블록 리텐션 심화 대본 구조 (5~15분 미드·롱폼용)",
+   "steps": [
+    "Hard Hook: 긴장감·결과·문제를 첫 줄에 즉시 제시",
+    "Setup & Bridge: 전체 내용을 다 스포일러하지 않고 시청자가 얻을 이득만 브리핑",
+    "Value Beat 1 (기본 가치) -> Value Beat 2 (더 강력한 심화 가치) -> Value Beat 3 (가장 실용적인 핵심 가치)",
+    "Selective Recap: 모든 문장이 아닌 핵심 인사이트만 압축 요약",
+    "Next-Video Transition: 다음 영상으로 넘어가야 할 이유를 제시하는 최종 루프"
+   ],
+   "tip": "가장 약한 정보를 앞에 두고 뒤로 갈수록 가치가 커지게 배치해야 중반 이탈을 막을 수 있습니다.",
+   "source_url": "https://www.hooked.so/blog/script-for-youtube-video"
+  },
+  {
+   "format": "shortform",
+   "name": "60초 미만 4비트 고밀도 숏폼 공식 (4-Beat Short Structure)",
+   "steps": [
+    "Cold-Open Hook (0~3초): 인사 없이 첫 문장부터 반전 주장·시각적 증거·질문 투척",
+    "One Core Payoff: 부차적인 설명을 뺀 단 하나의 핵심 인사이트/결론 전달",
+    "Visual Demonstration: 말한 내용을 즉각 증명하거나 보여주는 시각적 시연",
+    "Punchy CTA: 다음 편이나 관련 정보로 이어지는 짧은 행동 유도"
+   ],
+   "tip": "숏폼 한 편에는 반드시 '하나의 핵심 메시지'만 담아야 완주율과 루프 재생률이 올라갑니다.",
+   "source_url": "https://www.hooked.so/blog/script-for-youtube-video"
+  },
+  {
+   "format": "shortform",
+   "name": "문제 해결형 숏폼 대본 구조 (Problem - Agitate - Fix - Proof)",
+   "steps": [
+    "직설적 타깃 호출 훅 (예: '~하고 있다면 지금 당장 멈추세요')",
+    "문제 원인 짚기 (대부분이 잘못 알고 있는 통념 지적)",
+    "즉각 적용 가능한 해결책 1~3가지 빠른 컷 전환으로 제시",
+    "전후 비교(Before & After) 결과 증명 및 저장·팔로우 유도"
+   ],
+   "tip": "첫 3초 안에 자막과 음성이 동시에 타깃 시청자의 페인포인트를 찔러 스크롤을 멈추게 하세요.",
+   "source_url": "https://virvid.ai/blog/ai-shorts-hooks-templates"
+  },
+  {
+   "format": "shortform",
+   "name": "Kallaway 5단계 숏폼 스토리텔링 프레임워크",
+   "steps": [
+    "Packaging & Click Confirmation: 첫 장면에서 시청자의 기대와 현실의 간극 자극",
+    "5-Step Intro Hook: 문맥 제시 -> 반전/호기심 유발 -> 시청 가치 약속",
+    "Body (2-1-3-4 기법): 두 번째로 좋은 포인트를 먼저 배치해 초반 몰입 확보 후 가장 강력한 핵심 포인트 전개",
+    "Fortune Cookie Outro: 여운을 남기는 한 줄 통찰 요약",
+    "Native Embedded CTA: 흐름을 끊지 않고 자연스럽게 녹아든 행동 유도"
+   ],
+   "tip": "가장 좋은 내용을 맨 앞에 다 쓰면 중간에 이탈하므로 2번째로 좋은 내용을 먼저 배치해 기대감을 유지하세요.",
+   "source_url": "https://www.youtube.com/watch?v=7I50PECz7SU"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "업데이트 버튼을 누를 때마다 여기서 아직 안 본 항목이 몇 개씩 나온다. data/inbox/*.json(제미나이·메타AI 수집분)도 빌드하면 여기 뒤에 붙는다.",
+  "sites": [
+    {"id": "capcut-templates-hub", "name": "CapCut 템플릿 홈", "url": "https://www.capcut.com/templates", "category": "shortform", "formats": ["shortform", "carousel"], "desc": "영상·이미지 템플릿 수천 개를 주제별로 둘러보기", "free": "무료", "found_via": "웹검색"},
+    {"id": "capcut-short-cinema", "name": "CapCut 숏 시네마 템플릿", "url": "https://www.capcut.com/explore/short-cinema", "category": "shortform", "formats": ["shortform"], "desc": "영화 같은 색감·자막의 짧은 시네마틱 영상 템플릿", "free": "무료", "found_via": "웹검색"},
+    {"id": "buffer-trending-audio", "name": "Buffer 인스타 트렌드 사운드", "url": "https://buffer.com/resources/trending-audio-instagram/", "category": "trend", "formats": ["shortform"], "desc": "매달 뜨는 릴스 사운드와 활용 방법", "free": "무료", "found_via": "웹검색"},
+    {"id": "kapwing-templates", "name": "Kapwing 템플릿", "url": "https://www.kapwing.com/templates", "category": "shortform", "formats": ["shortform", "longform"], "desc": "밈·자막·쇼츠용 브라우저 영상 편집 템플릿", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "adobe-express-templates", "name": "Adobe Express 템플릿", "url": "https://www.adobe.com/express/templates", "category": "design", "formats": ["shortform", "carousel", "longform"], "desc": "릴스·썸네일·카드뉴스 템플릿, 어도비 폰트 포함", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "vistacreate-templates", "name": "VistaCreate 템플릿", "url": "https://create.vista.com/templates/", "category": "design", "formats": ["carousel", "shortform"], "desc": "애니메이션 SNS 게시물·스토리 템플릿", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "flexclip-templates", "name": "FlexClip 영상 템플릿", "url": "https://www.flexclip.com/template/", "category": "shortform", "formats": ["shortform", "longform"], "desc": "유튜브 인트로·광고·숏폼 영상 템플릿", "free": "부분무료", "found_via": "웹검색"},
+
+    {"id": "envato-video-templates", "name": "Envato Elements 영상 템플릿", "url": "https://elements.envato.com/video-templates", "category": "design", "formats": ["longform", "shortform"], "desc": "프리미어·애프터이펙트·캡컷용 고급 영상 템플릿 (구독제)", "free": "유료", "found_via": "웹검색"},
+    {"id": "mixkit-premiere", "name": "Mixkit 무료 프리미어 템플릿", "url": "https://mixkit.co/free-premiere-pro-templates/", "category": "design", "formats": ["longform", "shortform"], "desc": "자막·타이틀·트랜지션 무료 프리미어 프로 템플릿", "free": "무료", "found_via": "웹검색"},
+    {"id": "pexels-videos", "name": "Pexels 무료 영상", "url": "https://www.pexels.com/ko-kr/videos/", "category": "design", "formats": ["longform", "shortform"], "desc": "저작권 걱정 없는 B롤 영상·사진", "free": "무료", "found_via": "웹검색"},
+    {"id": "gongu", "name": "공유마당 (한국저작권위원회)", "url": "https://gongu.copyright.or.kr/", "category": "korean", "formats": ["blog", "longform", "shortform"], "desc": "자유이용 가능한 이미지·음원·영상·폰트", "free": "무료", "found_via": "웹검색"},
+    {"id": "storyblocks-toolkit", "name": "Boords 스토리보드 템플릿", "url": "https://boords.com/storyboard-template", "category": "script", "formats": ["longform", "shortform"], "desc": "PDF·PPT 스토리보드 양식 무료 다운로드", "free": "무료", "found_via": "웹검색"},
+    {"id": "studiobinder-storyboard", "name": "StudioBinder 스토리보드", "url": "https://www.studiobinder.com/storyboard-creator/", "category": "script", "formats": ["longform"], "desc": "샷 리스트와 연결되는 온라인 스토리보드 도구", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "typefully-post-templates", "name": "Typefully 게시물 템플릿", "url": "https://typefully.com/blog/twitter-post-templates", "category": "thread", "formats": ["threads"], "desc": "짧은 글 SNS(X·스레드)에 쓰는 문장 구조 템플릿", "free": "무료", "found_via": "웹검색"},
+
+    {"id": "answerthepublic", "name": "AnswerThePublic", "url": "https://answerthepublic.com/", "category": "blog", "formats": ["blog", "longform"], "desc": "사람들이 검색하는 질문을 모아 블로그 소제목·FAQ로 활용", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "google-trends-kr", "name": "Google 트렌드 (한국)", "url": "https://trends.google.co.kr/trending?geo=KR", "category": "trend", "formats": ["blog", "shortform", "longform"], "desc": "지금 급상승 검색어로 주제 잡기", "free": "무료", "found_via": "웹검색"},
+    {"id": "notion-templates", "name": "Notion 템플릿 갤러리", "url": "https://www.notion.com/templates", "category": "blog", "formats": ["blog", "longform"], "desc": "콘텐츠 캘린더·유튜브 기획·블로그 관리 노션 템플릿", "free": "부분무료", "found_via": "웹검색"},
+    {"id": "trello-marketing", "name": "Trello 마케팅 템플릿", "url": "https://trello.com/templates/marketing", "category": "blog", "formats": ["blog", "shortform"], "desc": "콘텐츠 일정표·발행 관리 보드 템플릿", "free": "무료", "found_via": "웹검색"},
+    {"id": "brunch", "name": "브런치스토리", "url": "https://brunch.co.kr/", "category": "korean", "formats": ["blog"], "desc": "잘 읽히는 긴 글의 도입·소제목·마무리 구성 참고", "free": "무료", "found_via": "웹검색"},
+    {"id": "pinterest", "name": "Pinterest", "url": "https://www.pinterest.com/", "category": "design", "formats": ["carousel", "blog", "longform"], "desc": "'youtube thumbnail', 'carousel design' 검색으로 레이아웃 무드보드", "free": "무료", "found_via": "웹검색"},
+    {"id": "hootsuite-photo-dump", "name": "Hootsuite 포토덤프 가이드", "url": "https://blog.hootsuite.com/photo-dump/", "category": "carousel", "formats": ["carousel"], "desc": "인스타 '포토덤프' 캐러셀 구성과 캡션 예시", "free": "무료", "found_via": "웹검색"},
+
+    {"id": "manychat-carousel", "name": "ManyChat 캐러셀 게시물 가이드", "url": "https://manychat.com/blog/carousel-posts-on-instagram/", "category": "carousel", "formats": ["carousel"], "desc": "캐러셀 장별 흐름과 댓글 자동응답 연결 팁", "free": "무료", "found_via": "웹검색"},
+    {"id": "socialbee-trending-songs", "name": "SocialBee 이번 주 인스타 인기곡", "url": "https://socialbee.com/blog/trending-instagram-songs-this-week/", "category": "trend", "formats": ["shortform"], "desc": "주간 릴스 인기곡과 어울리는 영상 아이디어", "free": "무료", "found_via": "웹검색"},
+    {"id": "kapwing-capcut-alternatives", "name": "Kapwing: CapCut 템플릿 받기 & 대안", "url": "https://www.kapwing.com/resources/how-to-get-capcuts-video-templates-best-alternatives/", "category": "shortform", "formats": ["shortform"], "desc": "캡컷 템플릿 쓰는 법과 품질 주의점, 대체 도구 비교", "free": "무료", "found_via": "웹검색"},
+    {"id": "metricool-capcut", "name": "Metricool: 캡컷 템플릿으로 숏폼 만들기", "url": "https://metricool.com/capcut-templates/", "category": "shortform", "formats": ["shortform"], "desc": "캡컷 템플릿 찾기부터 업로드까지 단계별 안내", "free": "무료", "found_via": "웹검색"},
+    {"id": "vidiq-thumbnail-style", "name": "vidIQ 채널에 맞는 썸네일 스타일", "url": "https://vidiq.com/blog/post/choose-thumbnail-style-youtube/", "category": "thumbnail", "formats": ["longform"], "desc": "분야별 썸네일 스타일 고르는 기준과 예시", "free": "무료", "found_via": "웹검색"},
+    {"id": "1of10-thumbnail-ideas", "name": "1of10 분야별 썸네일 아이디어 50", "url": "https://1of10.com/blog/youtube-thumbnail-ideas/", "category": "thumbnail", "formats": ["longform"], "desc": "클릭 잘 되는 썸네일 아이디어를 분야별로 50가지", "free": "무료", "found_via": "웹검색"},
+    {"id": "later-youtube-script-blog", "name": "Later 유튜브 대본 쓰는 법", "url": "https://later.com/blog/how-to-write-a-youtube-script/", "category": "longform", "formats": ["longform"], "desc": "단계별 대본 작성법 (템플릿과 함께 보기)", "free": "무료", "found_via": "웹검색"}
+  ]
+}

@@ -1,0 +1,410 @@
+{
+ "collected_by": "Gemini",
+ "collected_at": "2026-12-16",
+ "note": "EGO 브라우저로 gemini.google.com 에 docs/GEMINI_HOMEPAGE_TASK.md 질문 → 받은 JSON. 주소는 Claude가 접속 확인(lapa.ninja는 봇 차단 403이지만 실제 운영 중). Framer 마켓은 1차 메타AI 수집과 겹쳐 제외.",
+ "sites": [
+  {
+   "name": "Landingfolio",
+   "url": "https://www.landingfolio.com",
+   "category": "web",
+   "desc": "SaaS·스타트업 중심의 고전환 랜딩페이지 디자인 영감 및 컴포넌트 갤러리",
+   "free": "부분무료",
+   "found_from": "best landing page inspiration galleries",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Land-book",
+   "url": "https://land-book.com",
+   "category": "web",
+   "desc": "랜딩페이지, 포트폴리오, 이커머스 등 카테고리별 최신 웹사이트 큐레이션 갤러리",
+   "free": "부분무료",
+   "found_from": "landing page design gallery curation",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "One Page Love",
+   "url": "https://onepagelove.com",
+   "category": "web",
+   "desc": "원페이지 웹사이트·랜딩페이지 영감과 무료/유료 템플릿을 함께 제공하는 아카이브",
+   "free": "부분무료",
+   "found_from": "one page website inspiration templates",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Awwwards",
+   "url": "https://www.awwwards.com",
+   "category": "web",
+   "desc": "전 세계 웹 에이전시·디자이너의 인터랙션 및 실험적 웹사이트 수상작 모음",
+   "free": "무료",
+   "found_from": "web design awards inspiration sites",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Godly",
+   "url": "https://godly.website",
+   "category": "web",
+   "desc": "모션·타이포그래피가 돋보이는 트렌디한 웹 디자인 레퍼런스 갤러리",
+   "free": "무료",
+   "found_from": "best web design inspiration websites",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Lapa Ninja",
+   "url": "https://www.lapa.ninja",
+   "category": "web",
+   "desc": "6,000개 이상의 풀페이지 랜딩페이지 스크린샷과 무료 HTML/Figma 템플릿 모음",
+   "free": "무료",
+   "found_from": "landing page gallery free templates",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "SaaS Landing Page",
+   "url": "https://saaslandingpage.com",
+   "category": "web",
+   "desc": "유명 SaaS 기업의 랜딩페이지·가격표·기능 섹션 사례 특화 갤러리",
+   "free": "무료",
+   "found_from": "SaaS landing page inspiration examples",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Webflow Templates",
+   "url": "https://webflow.com/templates",
+   "category": "web",
+   "desc": "Webflow 공식 반응형 웹사이트·포트폴리오·SaaS·쇼핑몰 템플릿 스토어",
+   "free": "부분무료",
+   "found_from": "Webflow website templates",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "HTML5 UP",
+   "url": "https://html5up.net",
+   "category": "web",
+   "desc": "CC 라이선스로 무료 다운로드·상업적 활용이 가능한 반응형 HTML5/CSS3 템플릿",
+   "free": "무료",
+   "found_from": "free responsive HTML5 website templates",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Cruip",
+   "url": "https://cruip.com",
+   "category": "web",
+   "desc": "스타트업·SaaS용 Tailwind CSS, HTML, React, Next.js 랜딩페이지 템플릿",
+   "free": "부분무료",
+   "found_from": "Tailwind CSS landing page templates",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Tailwind UI (Tailwind Plus)",
+   "url": "https://tailwindcss.com/plus",
+   "category": "web",
+   "desc": "Tailwind CSS 제작팀이 만든 히어로·가격표·FAQ 등 프로덕션급 UI 블록 및 템플릿",
+   "free": "부분무료",
+   "found_from": "Tailwind CSS UI components sections",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "shadcn/ui",
+   "url": "https://ui.shadcn.com",
+   "category": "web",
+   "desc": "복사·붙여넣기로 바로 쓰는 오픈소스 React/Tailwind UI 컴포넌트 및 페이지 블록",
+   "free": "무료",
+   "found_from": "open source UI component section blocks",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Relume",
+   "url": "https://www.relume.io",
+   "category": "web",
+   "desc": "AI 사이트맵·와이어프레임 생성과 Figma·Webflow용 1,000개 이상 섹션 블록 라이브러리",
+   "free": "부분무료",
+   "found_from": "web design section blocks library Figma Webflow",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Flowbite",
+   "url": "https://flowbite.com",
+   "category": "web",
+   "desc": "Tailwind CSS 기반 오픈소스 UI 컴포넌트 및 마케팅 랜딩페이지 섹션 블록 모음",
+   "free": "부분무료",
+   "found_from": "Tailwind CSS section blocks library",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Magic UI",
+   "url": "https://magicui.design",
+   "category": "web",
+   "desc": "랜딩페이지 제작에 특화된 애니메이션 React·Tailwind UI 컴포넌트 라이브러리",
+   "free": "부분무료",
+   "found_from": "landing page animated UI components",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Aceternity UI",
+   "url": "https://ui.aceternity.com",
+   "category": "web",
+   "desc": "모던 스타트업 웹사이트에 자주 쓰이는 인터랙티브 배경·카드·히어로 섹션 컴포넌트",
+   "free": "부분무료",
+   "found_from": "modern landing page UI components",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "21st.dev",
+   "url": "https://21st.dev",
+   "category": "web",
+   "desc": "AI 코딩 에이전트·개발자를 위한 커뮤니티 기반 React/Tailwind UI 컴포넌트 마켓",
+   "free": "부분무료",
+   "found_from": "AI coding UI components library",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Component Gallery",
+   "url": "https://component.gallery",
+   "category": "design",
+   "desc": "전 세계 주요 기업의 공개 디자인 시스템과 UI 컴포넌트 설계 사례를 모아둔 디렉토리",
+   "free": "무료",
+   "found_from": "design systems directory reference",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Design Systems Repo",
+   "url": "https://designsystemsrepo.com",
+   "category": "design",
+   "desc": "유명 IT 기업의 디자인 시스템 문서·토큰·가이드라인을 정리한 큐레이션 아카이브",
+   "free": "무료",
+   "found_from": "public design systems collection",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "v0 by Vercel",
+   "url": "https://v0.dev",
+   "category": "web",
+   "desc": "프롬프트나 레퍼런스 이미지를 입력하면 웹사이트 UI와 랜딩페이지 코드를 생성하는 AI 도구",
+   "free": "부분무료",
+   "found_from": "AI web design generator tools",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Mobbin",
+   "url": "https://mobbin.com",
+   "category": "design",
+   "desc": "실제 서비스 중인 웹·모바일 앱의 화면 플로우와 UI 패턴을 검색하는 레퍼런스 라이브러리",
+   "free": "부분무료",
+   "found_from": "UI UX screen patterns reference library",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Realtime Colors",
+   "url": "https://www.realtimecolors.com",
+   "category": "design",
+   "desc": "실제 랜딩페이지 레이아웃 위에 컬러 팔레트와 폰트 조합을 즉시 적용해 보는 도구",
+   "free": "무료",
+   "found_from": "website color palette font preview tool",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Coolors",
+   "url": "https://coolors.co",
+   "category": "design",
+   "desc": "웹사이트 배색 팔레트 생성 및 대비율(접근성) 검사를 지원하는 대표 컬러 도구",
+   "free": "부분무료",
+   "found_from": "color palette generator web design",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Fontpair",
+   "url": "https://www.fontpair.co",
+   "category": "design",
+   "desc": "웹사이트 제목·본문에 어울리는 Google Fonts 조합을 예시와 함께 추천하는 사이트",
+   "free": "무료",
+   "found_from": "Google fonts pairing tool web design",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Typescale",
+   "url": "https://typescale.com",
+   "category": "design",
+   "desc": "웹사이트 헤딩과 본문의 타이포그래피 크기 비율(모듈러 스케일)을 시각적으로 계산하는 도구",
+   "free": "무료",
+   "found_from": "web typography scale generator",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "아임웹 (imweb)",
+   "url": "https://imweb.me",
+   "category": "korean",
+   "desc": "국내 소상공인·브랜드·쇼핑몰용 한국어 반응형 웹사이트·랜딩페이지 템플릿 제공 빌더",
+   "free": "부분무료",
+   "found_from": "한국 홈페이지 템플릿 빌더 아임웹",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "카페24 디자인센터",
+   "url": "https://d.cafe24.com",
+   "category": "korean",
+   "desc": "국내 쇼핑몰·브랜드 사이트 구축용 PC/모바일 디자인 스킨 및 템플릿 마켓",
+   "free": "부분무료",
+   "found_from": "카페24 쇼핑몰 디자인 템플릿",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "Wix 한국어 웹사이트 템플릿",
+   "url": "https://ko.wix.com/website/templates",
+   "category": "korean",
+   "desc": "비즈니스·포트폴리오·쇼핑몰·이벤트 등 업종별 무료 한국어 웹사이트 템플릿 제공",
+   "free": "부분무료",
+   "found_from": "윅스 한국어 웹사이트 템플릿",
+   "formats": [
+    "homepage"
+   ]
+  },
+  {
+   "name": "식스샵 (sixshop)",
+   "url": "https://www.sixshop.com",
+   "category": "korean",
+   "desc": "국내 D2C 브랜드·자사몰 구축에 특화된 미니멀 한국어 쇼핑몰 디자인 템플릿 플랫폼",
+   "free": "유료",
+   "found_from": "한국 자사몰 쇼핑몰 템플릿 식스샵",
+   "formats": [
+    "homepage"
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "format": "homepage",
+   "name": "고전환 SaaS·B2B 랜딩페이지 표준 구조",
+   "for": "SaaS 제품, AI 툴, B2B 소프트웨어 및 구독형 웹 서비스 메인 랜딩페이지",
+   "steps": [
+    "내비게이션 바: 로고, 핵심 메뉴(기능·가격·고객사례) 3~4개와 단일 CTA 버튼을 고정 배치",
+    "히어로 섹션: 핵심 가치 제안 헤드라인, 부연 설명, 즉시 행동 유도 CTA와 실제 제품 UI 스크린샷·데모 배치",
+    "사회적 증거(로고월): 도입 고객사 로고, 누적 사용자 수 또는 주요 미디어 언급을 배치해 초기 신뢰 확보",
+    "문제 제기 및 해결책: 타깃 고객이 겪는 기존 업무의 불편함을 짚고 자사 솔루션이 해결하는 방식을 제시",
+    "핵심 기능 소개(지그재그/벤토 그리드): 기능 나열이 아닌 사용자 혜택(Benefit) 중심의 3~4개 핵심 기능과 시각 자료",
+    "작동 방식(3단계 프로세스): 가입부터 결과 확인까지 1-2-3단계로 단순화해 도입 장벽 완화",
+    "고객 후기 및 사례 연구: 직함·회사명이 포함된 실제 리뷰와 정량적 성과 수치(예: 업무 시간 40% 단축)",
+    "가격 플랜 비교표: 무료·프로·엔터프라이즈 등 요금제 비교와 추천 플랜 강조",
+    "자주 묻는 질문(FAQ): 결제·환불·보안·연동 등 구매 직전 망설임을 해소하는 아코디언 Q&A",
+    "최종 CTA 및 푸터: 페이지 하단 전환 버튼 재강조와 약관·개인정보처리방침·연락처가 담긴 푸터"
+   ],
+   "tip": "히어로 섹션에는 이탈을 유발하는 외부 링크를 빼고 '무료로 시작하기' 같은 단일 행동만 남기는 것이 전환율에 유리합니다.",
+   "source_url": "https://www.landingfolio.com"
+  },
+  {
+   "format": "homepage",
+   "name": "프리랜서·에이전시 포트폴리오 홈페이지 구조",
+   "for": "웹디자이너, 개발자, 크리에이터, 디자인 스튜디오 및 외주 에이전시 웹사이트",
+   "steps": [
+    "히어로 소개: 전문 분야와 해결 가능한 비즈니스 가치를 한 문장으로 정의하고 프로젝트 문의 CTA 배치",
+    "대표 작업물 쇼케이스: 가장 자신 있는 3~6개 프로젝트를 썸네일·클라이언트·역할 태그와 함께 그리드로 노출",
+    "케이스 스터디 요약: 단순 결과물 이미지가 아니라 '문제 정의 → 디자인/개발 과정 → 성과' 흐름을 압축 제시",
+    "제공 서비스 및 전문 역량: UI/UX 디자인, 프론트엔드 개발 등 의뢰 가능한 작업 범위와 사용 툴 안내",
+    "클라이언트 추천사: 함께 일한 고객사 담당자의 피드백과 협업 만족도 인용구 배치",
+    "소개(About) 및 작업 방식: 작업자의 철학·경력 요약과 의뢰 후 진행 절차(상담-견적-제작-납품) 안내",
+    "문의 폼 및 푸터: 이메일·간편 문의 폼·SNS 링크를 배치해 바로 프로젝트 의뢰로 연결"
+   ],
+   "tip": "작업물을 20개 나열하기보다 수주하고 싶은 업종과 가장 닮은 대표 프로젝트 4개를 상단에 크게 보여주는 것이 효과적입니다.",
+   "source_url": "https://onepagelove.com"
+  },
+  {
+   "format": "homepage",
+   "name": "D2C 브랜드·자사몰 쇼핑몰 메인 구조",
+   "for": "의류, 뷰티, 리빙, 식품 등 자체 브랜드를 판매하는 이커머스 쇼핑몰 메인 페이지",
+   "steps": [
+    "상단 공지 바 및 헤더: 첫 구매 쿠폰·무료배송 기준 안내 띠배너와 검색·카테고리·장바구니 내비게이션",
+    "메인 프로모션 히어로 배너: 시즌 주력 상품 또는 신제품 캠페인 비주얼과 '지금 쇼핑하기' 버튼",
+    "카테고리 퀵 메뉴: 모바일에서도 한 번에 이동할 수 있는 아이콘·썸네일 기반 상품군 바로가기",
+    "베스트셀러 및 추천 상품 그리드: 판매량·평점이 높은 대표 상품 4~8개를 가격·할인율·리뷰 수와 함께 노출",
+    "브랜드 스토리 및 차별점: 원료·공정·디자인 철학 등 타사 제품 대신 이 브랜드를 사야 하는 이유 설명",
+    "포토 리뷰 및 SNS UGC 갤러리: 실제 구매자의 착용·사용 후기 사진과 별점을 배치해 구매 확신 강화",
+    "회원 혜택·멤버십 안내 및 푸터: 신규 가입 적립금·카카오톡 채널 추가 혜택과 사업자 정보·CS 안내 푸터"
+   ],
+   "tip": "방문자 대부분이 모바일로 유입되므로 첫 화면에서 핵심 혜택 배너와 베스트 상품 2열 그리드가 바로 보이도록 높이를 조절하세요.",
+   "source_url": "https://imweb.me"
+  },
+  {
+   "format": "homepage",
+   "name": "소상공인·오프라인 매장·로컬 비즈니스 홈페이지 구조",
+   "for": "병원, 학원, 카페·레스토랑, 인테리어, 법률·세무 사무소 등 지역 기반 매장·서비스 홈페이지",
+   "steps": [
+    "히어로 섹션: 지역명과 핵심 업종이 드러나는 헤드라인, 매장 대표 사진, '예약하기·전화상담' 즉시 버튼",
+    "핵심 강점 3가지 요약: 경력·자격, 주차·야간진료·당일시공 등 고객이 가장 먼저 따지는 편의 요소 아이콘 카드",
+    "대표 메뉴·서비스 및 가격 안내: 주요 시술·수업·메뉴 항목과 투명한 가격대 또는 견적 기준 안내",
+    "공간·시설 및 작업 사례 갤러리: 매장 내부 사진이나 실제 시공·수업 결과물을 보여주어 방문 불안감 해소",
+    "방문자 리뷰 및 평점: 네이버·카카오·구글 지도 리뷰 캡처 또는 실제 고객 후기 요약 배치",
+    "오시는 길·영업시간·주차 안내: 지도 임베드, 대중교통/주차 정보, 영업시간 및 휴무일 명시",
+    "간편 상담·예약 폼 및 하단 고정 바: 이름·연락처·희망 일시만 입력하는 짧은 폼과 모바일 하단 전화·카카오톡 버튼"
+   ],
+   "tip": "로컬 비즈니스는 화려한 모션보다 영업시간, 위치, 주차 여부, 즉시 예약 버튼을 3초 안에 찾을 수 있게 만드는 것이 핵심입니다.",
+   "source_url": "https://ko.wix.com/website/templates"
+  },
+  {
+   "format": "homepage",
+   "name": "웨비나·컨퍼런스·사전예약 이벤트 신청 페이지 구조",
+   "for": "온라인 세미나, 오프라인 컨퍼런스, 신제품 사전예약, 무료 자료 배포 리드 수집 페이지",
+   "steps": [
+    "히어로 및 핵심 일정 배너: 행사 주제, 개최 일시·장소(온라인 여부), 참가비(무료/유료)와 '지금 신청하기' 버튼",
+    "참가 대상(이런 분께 추천합니다): 타깃 독자가 '내 이야기'라고 느끼게 만드는 3~4개 체크리스트",
+    "세션 프로그램 및 커리큘럼: 시간대별 발표 주제와 참가자가 얻어갈 구체적인 인사이트·혜택 정리",
+    "연사 및 주최자 소개: 발표자의 프로필 사진, 현직·경력, 대표 이력을 제시해 콘텐츠 신뢰도 확보",
+    "참가자 혜택 및 얼리버드 안내: 사전 신청자 한정 자료집·쿠폰 제공과 마감 임박 카운트다운 또는 잔여 좌석 표시",
+    "신청 폼 및 FAQ: 입력 항목을 3~4개(이름·이메일·직무 등)로 최소화한 신청 폼과 참석 방법 안내 Q&A"
+   ],
+   "tip": "신청 페이지에서는 상단 내비게이션 메뉴를 제거(No-Nav)해 다른 페이지로 새어나가는 이탈률을 줄이는 것이 정석입니다.",
+   "source_url": "https://www.lapa.ninja"
+  }
+ ]
+}

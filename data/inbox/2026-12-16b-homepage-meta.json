@@ -1,0 +1,293 @@
+{
+ "collected_by": "Meta AI",
+ "collected_at": "2026-12-16",
+ "note": "EGO 브라우저로 meta.ai 에 홈페이지 템플릿 질문(docs/META_TASK.md 홈페이지 편). 이번에도 JSON 없이 글로 답해서, 답에 나온 사이트 이름을 Claude가 공식 주소로 옮기고 접속 확인. 제미나이 수집과 겹치는 곳(Land-book, Lapa Ninja, Landingfolio, One Page Love 등)은 뺌.",
+ "sites": [
+  {
+   "name": "Landdding",
+   "url": "https://landdding.com",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "웹디자인 약 2,800개를 쇼핑몰·포트폴리오·서비스 소개처럼 만들 사이트 형태별로 찾아보는 갤러리",
+   "free": "부분무료",
+   "found_from": "스레드 한국어 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "Landing.gallery",
+   "url": "https://www.landing.gallery",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "스타트업·앱·SaaS 랜딩페이지를 큰 썸네일로 빠르게 훑어보는 미니멀 큐레이션",
+   "free": "무료",
+   "found_from": "인스타 @siwon.designer 영감 사이트 소개 (메타AI 요약)"
+  },
+  {
+   "name": "Minimal Gallery",
+   "url": "https://minimal.gallery",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "흰 배경·간결한 타이포 중심의 미니멀 웹사이트만 모은 갤러리",
+   "free": "무료",
+   "found_from": "인스타 @siwon.designer 영감 사이트 소개 (메타AI 요약)"
+  },
+  {
+   "name": "Saaspo",
+   "url": "https://saaspo.com",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "SaaS 랜딩페이지 전문 갤러리. 가격·기능 섹션 표현 방식을 공부하기 좋음",
+   "free": "부분무료",
+   "found_from": "인스타 @ux.robin 랜딩 영감 5곳 (메타AI 요약)"
+  },
+  {
+   "name": "SaaSFrame",
+   "url": "https://saasframe.io",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "SaaS 랜딩·가격 페이지·이메일 화면을 섹션별로 모아 둔 레퍼런스",
+   "free": "부분무료",
+   "found_from": "랜딩페이지 섹션 공부 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "Unsection",
+   "url": "https://unsection.com",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "후기·가격·CTA 등 섹션 단위로 웹디자인 영감을 찾는 곳",
+   "free": "무료",
+   "found_from": "섹션별 레퍼런스 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "Navbar Gallery",
+   "url": "https://www.navbar.gallery",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "실제 사이트의 상단 내비게이션 바만 모아 보는 갤러리",
+   "free": "무료",
+   "found_from": "섹션별 레퍼런스 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "Footer.design",
+   "url": "https://www.footer.design",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "웹사이트 푸터 디자인만 모아 둔 레퍼런스",
+   "free": "무료",
+   "found_from": "섹션별 레퍼런스 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "landing.love",
+   "url": "https://landing.love",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "애니메이션·인터랙션이 돋보이는 랜딩페이지 큐레이션",
+   "free": "무료",
+   "found_from": "포트폴리오·에이전시 사이트 추천 (메타AI 요약)"
+  },
+  {
+   "name": "GetLayers 템플릿",
+   "url": "https://www.getlayers.ai/templates",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "몰입형 웹사이트 템플릿마다 다시 만드는 AI 프롬프트를 같이 줌. 복사해 AI에 붙여 넣어 재구축",
+   "free": "부분무료",
+   "found_from": "인스타 @textura.us 랜딩 영감 4곳 (메타AI 요약)"
+  },
+  {
+   "name": "Jiro",
+   "url": "https://jiro.build",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "웹사이트를 바이브코딩으로 만들 때 쓰는 디자인 프롬프트 라이브러리",
+   "free": "부분무료",
+   "found_from": "AI 프롬프트 기반 템플릿 소개 (메타AI 요약)"
+  },
+  {
+   "name": "Readymag",
+   "url": "https://readymag.com",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "코딩 없이 만드는 크리에이티브 랜딩·포트폴리오·매거진형 웹사이트 빌더와 템플릿",
+   "free": "부분무료",
+   "found_from": "인스타 릴스 템플릿 소개 (메타AI 요약)"
+  },
+  {
+   "name": "Cargo",
+   "url": "https://cargo.site",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "디자이너·작가 포트폴리오 사이트 빌더. 개성 있는 템플릿이 많음",
+   "free": "부분무료",
+   "found_from": "It's Nice That 포트폴리오 사이트 소개 (메타AI 요약)"
+  },
+  {
+   "name": "Siteinspire",
+   "url": "https://www.siteinspire.com",
+   "category": "web",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "스타일·유형·주제별로 분류된 잘 만든 웹사이트 쇼케이스",
+   "free": "무료",
+   "found_from": "웹사이트 영감 사이트 추천 (메타AI 요약)"
+  },
+  {
+   "name": "Dribbble",
+   "url": "https://dribbble.com",
+   "category": "design",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "디자이너 시안·웹 UI 샷 모음. 콘셉트·무드를 먼저 찾을 때",
+   "free": "부분무료",
+   "found_from": "포트폴리오 영감 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "Behance",
+   "url": "https://www.behance.net",
+   "category": "design",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "웹사이트·브랜딩 프로젝트를 케이스 스터디 형태로 보는 포트폴리오 플랫폼",
+   "free": "무료",
+   "found_from": "포트폴리오 영감 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "디자인키트",
+   "url": "https://designkits.co.kr",
+   "category": "korean",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "텍스트·이미지만 바꾸면 되는 한국형 웹사이트·프로모션 랜딩 템플릿",
+   "free": "유료",
+   "found_from": "국내 1인 사업자 템플릿 게시물 (메타AI 요약)"
+  },
+  {
+   "name": "브랜룸",
+   "url": "https://branroom.com",
+   "category": "korean",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "브랜드 랜딩페이지·로고·소셜 키트를 묶어 제작해 주는 국내 서비스",
+   "free": "유료",
+   "found_from": "국내 1인 사업자 템플릿 게시물 (메타AI 요약)"
+  }
+ ],
+ "structures": [
+  {
+   "format": "homepage",
+   "name": "전환형 랜딩페이지 9단계",
+   "for": "서비스·제품 소개 랜딩, 인스타·스레드에서 가장 많이 공유되는 표준 순서",
+   "steps": [
+    {
+     "label": "내비게이션",
+     "detail": "로고 + 메뉴 3~4개 + CTA 버튼 1개, 스크롤해도 CTA 보이게 고정"
+    },
+    {
+     "label": "히어로",
+     "detail": "결과 중심 헤드라인 + 서브헤드 + 주 CTA + 증명 신호 1개 + 제품 비주얼. 3초 안에 '뭔지·왜·다음 행동'"
+    },
+    {
+     "label": "로고 스트립",
+     "detail": "고객사 로고·숫자·평점·언론 중 1~2개로 신뢰 빌려오기"
+    },
+    {
+     "label": "문제 → 솔루션",
+     "detail": "고객 언어로 불편을 짚고 제품이 답이라고 연결"
+    },
+    {
+     "label": "혜택 + 작동 방식",
+     "detail": "기능보다 '그래서 뭐가 좋아지는지', 작동은 3단계로"
+    },
+    {
+     "label": "후기·숫자 증명",
+     "detail": "실제 사람 말 + Before/After, 수치, 사례"
+    },
+    {
+     "label": "가격·오퍼",
+     "detail": "추천 요금제 강조 + 무료 체험·환불 같은 위험 제거 문구"
+    },
+    {
+     "label": "FAQ",
+     "detail": "5~8개, 실제 반대 질문(가격·환불·기간) 먼저"
+    },
+    {
+     "label": "최종 CTA + 푸터",
+     "detail": "상단과 같은 CTA 반복, 푸터에 링크·법적 정보"
+    }
+   ],
+   "tip": "레퍼런스는 페이지 통째가 아니라 섹션 단위로 본다 — 히어로는 Lapa Ninja, 가격은 SaaSFrame, 푸터는 Footer.design.",
+   "source_url": "https://www.instagram.com/p/Dgc-WboDQHY/"
+  },
+  {
+   "format": "homepage",
+   "name": "1인 사업자 압축 랜딩",
+   "for": "혼자 운영하는 서비스·강의·상담 신청 페이지",
+   "steps": [
+    {
+     "label": "히어로",
+     "detail": "누구를 어떻게 돕는지 한 문장 + 신청 버튼"
+    },
+    {
+     "label": "신뢰 1줄",
+     "detail": "경력·수강생 수·평점 중 하나"
+    },
+    {
+     "label": "문제 3줄",
+     "detail": "고객이 지금 겪는 불편"
+    },
+    {
+     "label": "솔루션 3단계",
+     "detail": "신청 → 진행 → 결과"
+    },
+    {
+     "label": "후기 3개",
+     "detail": "사진·이름이 있는 짧은 후기 + 평점"
+    },
+    {
+     "label": "가격·오퍼",
+     "detail": "한 가지 상품, 기간 한정 혜택"
+    },
+    {
+     "label": "FAQ 5개",
+     "detail": "환불·기간·준비물"
+    },
+    {
+     "label": "최종 CTA",
+     "detail": "같은 신청 버튼 반복"
+    }
+   ],
+   "tip": "처음부터 코딩하지 말고 텍스트·이미지만 바꾸는 템플릿(Framer·Webflow·국내 템플릿)으로 시작하는 게 공유 빈도가 높다.",
+   "source_url": ""
+  }
+ ]
+}

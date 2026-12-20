@@ -1,0 +1,336 @@
+{
+ "collected_by": "getdesign.md",
+ "collected_at": "2026-12-16",
+ "note": "사용자가 참고하라고 한 getdesign.md 메인 목록(135개 중 홈페이지 참고용으로 많이 쓰일 24개)을 Claude가 옮김. 각 항목은 브랜드 공식이 아닌 독립 분석.",
+ "sites": [
+  {
+   "name": "getdesign.md",
+   "url": "https://getdesign.md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "유명 브랜드 웹사이트의 색·글꼴·간격·컴포넌트를 DESIGN.md 한 장으로 정리해 AI 코딩 에이전트(Claude Code·Cursor 등)에 넣어 쓰게 하는 모음. `npx getdesign@latest add 브랜드`",
+   "free": "부분무료",
+   "found_from": "사용자 지정 참고 사이트"
+  },
+  {
+   "name": "getdesign.md 전체 카탈로그",
+   "url": "https://getdesign.md/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "500개 이상 DESIGN.md 분석 전체 목록",
+   "free": "부분무료",
+   "found_from": "getdesign.md 메인"
+  },
+  {
+   "name": "Stripe DESIGN.md",
+   "url": "https://getdesign.md/stripe/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "결제 SaaS 랜딩의 교과서 — 그라데이션 히어로, 촘촘한 타이포. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Linear DESIGN.md",
+   "url": "https://getdesign.md/linear.app/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "어두운 배경·미세한 그라데이션의 개발툴 SaaS 스타일. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Vercel DESIGN.md",
+   "url": "https://getdesign.md/vercel/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "흑백 대비·기하학적 미니멀 개발자 플랫폼. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Apple DESIGN.md",
+   "url": "https://getdesign.md/apple/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "큰 제품 사진과 여백 중심의 제품 소개 페이지. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Notion DESIGN.md",
+   "url": "https://getdesign.md/notion/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "따뜻한 흑백 + 손그림 일러스트의 생산성 툴. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Airbnb DESIGN.md",
+   "url": "https://getdesign.md/airbnb/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "사진 카드 그리드와 둥근 모서리의 예약 서비스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Figma DESIGN.md",
+   "url": "https://getdesign.md/figma/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "선명한 원색 포인트의 크리에이티브 툴. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Framer DESIGN.md",
+   "url": "https://getdesign.md/framer/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "모션이 강한 노코드 웹 빌더 스타일. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Spotify DESIGN.md",
+   "url": "https://getdesign.md/spotify/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "다크 배경 + 형광 그린 포인트의 미디어 서비스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Claude DESIGN.md",
+   "url": "https://getdesign.md/claude/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "크림 배경·세리프 제목의 차분한 AI 서비스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Supabase DESIGN.md",
+   "url": "https://getdesign.md/supabase/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "다크 + 에메랄드 포인트의 개발자 백엔드. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Raycast DESIGN.md",
+   "url": "https://getdesign.md/raycast/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "글래스·네온 느낌의 데스크톱 앱 랜딩. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Shopify DESIGN.md",
+   "url": "https://getdesign.md/shopify/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "커머스 플랫폼의 신뢰감 있는 그린 톤. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Airtable DESIGN.md",
+   "url": "https://getdesign.md/airtable/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "밝은 컬러 블록의 협업 SaaS. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Webflow DESIGN.md",
+   "url": "https://getdesign.md/webflow/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "블루 포인트의 웹 빌더 마케팅 페이지. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Tesla DESIGN.md",
+   "url": "https://getdesign.md/tesla/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "전면 사진 + 최소한의 UI 자동차 브랜드. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Nike DESIGN.md",
+   "url": "https://getdesign.md/nike/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "굵은 대문자 타이포와 큰 이미지의 커머스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Starbucks DESIGN.md",
+   "url": "https://getdesign.md/starbucks/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "그린 브랜드 컬러의 매장·주문 서비스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Mercury DESIGN.md",
+   "url": "https://getdesign.md/mercury/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "절제된 고급 톤의 핀테크. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Revolut DESIGN.md",
+   "url": "https://getdesign.md/revolut/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "강한 대비의 모바일 금융 앱 랜딩. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Cursor DESIGN.md",
+   "url": "https://getdesign.md/cursor/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "AI 코드 에디터의 다크 개발툴 스타일. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Mintlify DESIGN.md",
+   "url": "https://getdesign.md/mintlify/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "문서 사이트형 SaaS, 그린 포인트. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Resend DESIGN.md",
+   "url": "https://getdesign.md/resend/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "순수 흑백의 개발자 이메일 서비스. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  },
+  {
+   "name": "Intercom DESIGN.md",
+   "url": "https://getdesign.md/intercom/design-md",
+   "category": "designmd",
+   "formats": [
+    "homepage"
+   ],
+   "desc": "고객 지원 SaaS의 친근한 일러스트 톤. 색·글꼴·레이아웃·컴포넌트 토큰 정리",
+   "free": "무료",
+   "found_from": "getdesign.md 목록"
+  }
+ ],
+ "structures": [
+  {
+   "format": "homepage",
+   "name": "DESIGN.md 구성 (AI에게 디자인 넘기기)",
+   "for": "AI 코딩 에이전트로 홈페이지를 만들 때 디자인 규칙을 한 파일로 정리",
+   "steps": [
+    {
+     "label": "Overview",
+     "detail": "브랜드 분위기·디자인 원칙 요약"
+    },
+    {
+     "label": "Colors",
+     "detail": "primary·canvas·surface·ink·muted 등 색 토큰"
+    },
+    {
+     "label": "Typography",
+     "detail": "글꼴, 제목·본문·캡션 크기와 굵기"
+    },
+    {
+     "label": "Layout",
+     "detail": "간격 단위, 그리드, 반응형 기준점"
+    },
+    {
+     "label": "Elevation & Depth",
+     "detail": "그림자·겹침 규칙"
+    },
+    {
+     "label": "Shapes",
+     "detail": "모서리 둥글기 단계"
+    },
+    {
+     "label": "Components",
+     "detail": "버튼·내비·히어로·카드·푸터 규칙"
+    },
+    {
+     "label": "Do's & Don'ts",
+     "detail": "지켜야 할 것과 피할 것"
+    }
+   ],
+   "tip": "마음에 드는 브랜드의 DESIGN.md를 프로젝트에 넣고 'Apply the ○○ design from getdesign.md to this project.'라고 요청하면 된다.",
+   "source_url": "https://getdesign.md/1win/design-md"
+  }
+ ]
+}
