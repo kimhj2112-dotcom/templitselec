@@ -169,7 +169,7 @@ def build(verbose=True):
 
     thumbs = {}
     if os.path.isdir(THUMBS):
-        for f in os.listdir(THUMBS):
+        for f in sorted(os.listdir(THUMBS)):  # 윈도우·리눅스 순서가 달라 매번 바뀌지 않게
             stem, ext = os.path.splitext(f)
             if ext.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
                 thumbs[stem] = f"assets/thumbs/{f}"
