@@ -1,6 +1,6 @@
 // python tools/build.py 가 만든 파일 — 직접 고치지 말고 data/*.json 을 고치세요
 window.TL = {
- "built_at": "2026-12-19",
+ "built_at": "2026-12-25",
  "categories": {
   "blog": {
    "label": "블로그",
